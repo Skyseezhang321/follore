@@ -11,7 +11,7 @@
   "repository": "https://github.com/Skyseezhang321/follore",
   "license": "MIT",
   "keywords": ["writing", "publishing", "columns", "newsletter"],
-  "icon": "./logo.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://follore.com/mcp-guide",
   "supportUrl": "https://follore.com/contact",
   "privacyPolicyUrl": "https://follore.com/legal/privacy",
